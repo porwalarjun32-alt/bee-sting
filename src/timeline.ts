@@ -1,0 +1,62 @@
+import { ThemeName } from "./util";
+
+/** Scene boundaries in seconds (synced to the 109.62 s narration). */
+export interface SceneDef { id: string; a: number; b: number; theme: ThemeName }
+export const SCENES: SceneDef[] = [
+  { id: "hook", a: 0, b: 6.0, theme: "mustard" },
+  { id: "danger30", a: 6.0, b: 10.8, theme: "crimson" },
+  { id: "barbs", a: 10.8, b: 16.5, theme: "teal" },
+  { id: "stuck", a: 16.5, b: 22.0, theme: "slate" },
+  { id: "sac", a: 22.0, b: 35.2, theme: "slate" },
+  { id: "wasted", a: 35.2, b: 49.0, theme: "mustard" },
+  { id: "myth", a: 49.0, b: 63.7, theme: "teal" },
+  { id: "step1", a: 63.7, b: 74.7, theme: "teal" },
+  { id: "steps234", a: 74.7, b: 87.0, theme: "mustard" },
+  { id: "allergy", a: 87.0, b: 100.7, theme: "charcoal" },
+  { id: "outro", a: 100.7, b: 109.62, theme: "mustard" },
+];
+
+export interface Cap { t: number; l1: string; l2: string }
+/** Top-left 2-line captions; each one lasts until the next starts (2–3.5 s beats). */
+export const CAPTIONS: Cap[] = [
+  { t: 0.0, l1: "BEE STING?", l2: "WHY RUB IRON?" },
+  { t: 3.0, l1: "WAIT...", l2: "BIG MISTAKE!" },
+  { t: 6.0, l1: "JUST 30 SECONDS", l2: "COSTS YOU DEARLY" },
+  { t: 8.4, l1: "EVERY SECOND", l2: "COUNTS" },
+  { t: 10.8, l1: "NOT A NEEDLE", l2: "SAW-LIKE BARBS" },
+  { t: 13.6, l1: "BARBS POINT", l2: "BACKWARD" },
+  { t: 16.5, l1: "HOOKED IN SKIN", l2: "BEE FLIES AWAY" },
+  { t: 19.3, l1: "STINGER STAYS", l2: "BEHIND" },
+  { t: 22.0, l1: "THE VENOM SAC", l2: "STAYS BEHIND" },
+  { t: 25.0, l1: "IT KEEPS", l2: "PUMPING" },
+  { t: 28.0, l1: "STILL PUMPING", l2: "30–60 SECONDS" },
+  { t: 31.0, l1: "VENOM GOES", l2: "DEEPER" },
+  { t: 33.2, l1: "NO TIME", l2: "TO WASTE" },
+  { t: 35.2, l1: "WASTED TIME", l2: "VENOM SPREADS" },
+  { t: 38.2, l1: "SEARCHING KEYS", l2: "APPLYING CHUNA" },
+  { t: 41.0, l1: "ALL VENOM", l2: "GOES IN" },
+  { t: 43.0, l1: "DIRTY KEY", l2: "INFECTION RISK" },
+  { t: 46.0, l1: "GERMS ON", l2: "THE KEY TIP" },
+  { t: 49.0, l1: "WHY RELIEF?", l2: "COLD NUMBING" },
+  { t: 52.0, l1: "SKIN GOES NUMB", l2: "NOT THE VENOM" },
+  { t: 55.0, l1: "PAIN FEELS", l2: "DISTRACTED" },
+  { t: 57.0, l1: "MYTH BUSTED", l2: "NO MAGIC IN IRON" },
+  { t: 60.3, l1: "VENOM DOESN'T", l2: "COME OUT" },
+  { t: 63.7, l1: "STEP 1:", l2: "SCRAPE IT OUT FAST" },
+  { t: 66.5, l1: "NAIL OR ATM CARD", l2: "ANYTHING WORKS" },
+  { t: 69.4, l1: "HOW FAST", l2: "MATTERS MOST" },
+  { t: 72.2, l1: "SPEED", l2: "SAVES YOU" },
+  { t: 74.7, l1: "STEP 2:", l2: "WASH WITH SOAP" },
+  { t: 78.2, l1: "STEP 3:", l2: "ICE REDUCES SWELLING" },
+  { t: 80.7, l1: "WRAP ICE", l2: "IN CLOTH" },
+  { t: 83.1, l1: "STEP 4:", l2: "DON'T SQUEEZE" },
+  { t: 85.2, l1: "NO SCRATCHING", l2: "NO PRESSING" },
+  { t: 87.0, l1: "ALLERGY ALERT", l2: "TROUBLE BREATHING?" },
+  { t: 89.6, l1: "FACE OR LIPS", l2: "SWELLING?" },
+  { t: 91.8, l1: "RASH ALL OVER", l2: "OR DIZZY?" },
+  { t: 94.0, l1: "DON'T WAIT", l2: "RUSH TO HOSPITAL" },
+  { t: 97.3, l1: "HOME REMEDY", l2: "STOPS HERE" },
+  { t: 100.7, l1: "COMMENT BELOW", l2: "SHARE WITH FAMILY" },
+  { t: 103.6, l1: "KEY OR CHUNA?", l2: "TELL US" },
+  { t: 106.6, l1: "SEND IT TO", l2: "THAT RELATIVE" },
+];

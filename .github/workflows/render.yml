@@ -1,0 +1,44 @@
+name: Render bee-sting.mp4
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Chrome system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev \
+            libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libatk-bridge2.0-0 libcups2
+
+      - run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Render 1080x1920 / 30fps / 3289 frames
+        run: npx remotion render BeeSting out/bee-sting.mp4 --concurrency=50% --timeout=120000
+
+      - name: Verify output
+        run: |
+          ls -lh out/bee-sting.mp4
+          ffprobe -v error -show_entries format=duration -of default=nw=1 out/bee-sting.mp4 || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bee-sting
+          path: out/bee-sting.mp4
+          retention-days: 14
