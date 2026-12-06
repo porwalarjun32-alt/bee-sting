@@ -69,7 +69,7 @@ export const Watermark: React.FC = () => (
       position: "absolute",
       left: 0,
       width: "100%",
-      top: 1690,
+      top: 1790,
       textAlign: "center",
       fontFamily: "Oswald, sans-serif",
       fontWeight: 700,

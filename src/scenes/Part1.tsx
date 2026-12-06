@@ -72,6 +72,13 @@ export const Hook: React.FC = () => {
         {/* hand pressing the iron key */}
         {t >= 3.35 && <Cut name="H1-hand-key" x={kx} y={ky} w={1000} anchor={[0, 0.42]} rot={kRot} floatAmp={3} />}
       </Camera>
+      {/* key + padlock props (outside the camera so they keep their size) */}
+      {t > 1.1 && t < 5.7 && (
+        <div style={{ opacity: 1 - P(t, 5.2, 5.6, (n) => n) }}>
+          <Cut name="K1-key" x={140} y={590} w={130} rot={18 + wave(t, 0.6) * 4} scale={pop(t, 1.2, 9, 150)} floatAmp={6} />
+          <Cut name="L1-padlock" x={340} y={620} w={170} rot={-8 + wave(t, 0.5, 0.3) * 4} scale={pop(t, 4.0, 8, 160)} floatAmp={6} />
+        </div>
+      )}
     </>
   );
 };
@@ -123,40 +130,50 @@ export const Danger30: React.FC = () => {
   );
 };
 
-/* ───────────────────────── 0:10.8 – 0:16.5  NOT A NEEDLE ───────────────────────── */
+/* ───────────────────────── 0:10.8 – 0:16.5  NOT A NEEDLE (zoom on stinger, then compare) ───────────────────────── */
 export const Barbs: React.FC = () => {
   const t = useT();
-  const z = 1 + 0.42 * P(t, 0, 5.7, INOUT);
-  const NH = 1100, SH = 1150;
-  const sx = 770, sy = 1140;
+  const e = P(t, 2.1, 3.4, INOUT); // stinger slides right + needle slides in
+  const SH = lerp(1350, 1120, e);
+  const SW = SH * (300 / 1372);
+  const sx = lerp(540, 770, e);
+  const sy = lerp(1180, 1150, e);
   const top = sy - SH / 2;
   const ys = [0.5, 0.62, 0.74, 0.86].map((f) => top + f * SH);
-  const pIn = pop(t, 0.1, 13, 90);
+  const pIn = pop(t, 0.05, 13, 90);
+  const z = t < 2.2 ? lerp(0.78, 1.22, OUT(P(t, 0, 2.1, (n) => n))) : lerp(1.22, 1.0, INOUT(P(t, 2.2, 3.4, (n) => n))) + 0.12 * P(t, 3.4, 5.7, INOUT);
+  const needleX = lerp(-160, 290, OUT(P(t, 2.15, 3.3, (n) => n)));
+  const NH = 1100;
   return (
     <>
       <Backdrop kind="teal" />
-      <Camera z={z} ox={760} oy={1350} blur={t < 0.3 ? 8 * (1 - t / 0.3) : 0}>
-        <Cut name="N1-needle" x={290} y={1140 + (1 - Math.min(1, pIn)) * 500} w={NH * (88 / 1336)} floatAmp={7} sway={0.8} />
-        <Cut name="ST1-stinger" x={sx} y={sy + (1 - Math.min(1, pIn)) * 600} w={SH * (300 / 1372)} floatAmp={7} sway={0.8} />
-        <RedX x={290} y={1140} size={380} t={t} at={1.3} />
-        {t < 3.0 && <Chip text="STRAIGHT" x={290} y={520} t={t} at={0.9} />}
-        {t < 3.0 && <Chip text="BARBED" x={770} y={520} t={t} at={1.1} bg="#FFD25A" />}
-        {/* glowing arrows + rings on barbs */}
-        {t > 1.6 &&
+      <Camera z={z} ox={540} oy={1250} blur={t < 0.3 ? 8 * (1 - t / 0.3) : 0}>
+        <Cut name="N1-needle" x={needleX} y={1150} w={NH * (88 / 1336)} floatAmp={6} sway={0.8} />
+        <Cut name="ST1-stinger" x={sx} y={sy + (1 - Math.min(1, pIn)) * 700} w={SW} floatAmp={7} sway={0.8} />
+        {/* small crossed badge by the needle (not covering it) */}
+        {t > 3.6 && (
+          <div style={{ position: "absolute", left: 290 + 70, top: 640, width: 110, height: 110, borderRadius: "50%", background: "#E4122C", border: "6px solid #fff",
+            transform: `scale(${pop(t, 3.6, 9, 160)})`, boxShadow: "0 10px 20px rgba(0,0,0,0.45)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <svg width={60} height={60} viewBox="0 0 100 100"><path d="M18 18 L82 82 M82 18 L18 82" stroke="#fff" strokeWidth={16} strokeLinecap="round" /></svg>
+          </div>
+        )}
+        {t > 3.3 && t < 6 && <Chip text="STRAIGHT" x={290} y={560} t={t} at={3.3} />}
+        {t > 3.5 && t < 6 && <Chip text="BARBED" x={770} y={560} t={t} at={3.5} bg="#FFD25A" />}
+        {/* glowing arrows + rings on barbs (always visible so the viewer clearly sees them) */}
+        {t > 0.9 &&
           ys.map((y, i) => {
-            const a = pop(t, 1.6 + i * 0.28, 10, 150);
+            const a = pop(t, 0.9 + i * 0.25, 10, 150);
             const bob = wave(t, 1.6, i * 0.2) * 14;
             return (
               <React.Fragment key={i}>
-                <svg width={300} height={90} style={{ position: "absolute", left: 880 + (1 - Math.min(1, a)) * 200 + bob, top: y - 45, opacity: Math.min(1, a), filter: "drop-shadow(0 0 14px #FFE066)" }}>
+                <svg width={300} height={90} style={{ position: "absolute", left: sx + SW * 0.45 + (1 - Math.min(1, a)) * 200 + bob, top: y - 45, opacity: Math.min(1, a), filter: "drop-shadow(0 0 14px #FFE066)" }}>
                   <path d="M296 45 H70 M70 45 L110 14 M70 45 L110 76" stroke="#FFE066" strokeWidth={12} strokeLinecap="round" fill="none" />
                 </svg>
-                <div style={{ position: "absolute", left: sx + 84 - 40, top: y - 40, width: 80, height: 80, borderRadius: "50%", border: "6px solid #FFE066",
+                <div style={{ position: "absolute", left: sx + SW * 0.335 - 40, top: y - 40, width: 80, height: 80, borderRadius: "50%", border: "6px solid #FFE066",
                   boxShadow: "0 0 24px #FFE066", opacity: Math.min(1, a) * (0.55 + 0.45 * wave(t, 1.4, i * 0.25)), transform: `scale(${0.9 + 0.2 * wave(t, 1.4, i * 0.25)})` }} />
               </React.Fragment>
             );
           })}
-        {/* sweep highlight running down the barbs */}
         <Glow x={sx} y={top + (0.45 + 0.45 * ((t * 0.6) % 1)) * SH} r={170} color="rgba(255,230,110,0.32)" blur={10} />
       </Camera>
     </>

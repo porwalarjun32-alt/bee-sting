@@ -16,7 +16,7 @@ for f in sorted(glob.glob(os.path.join(src, '*.png'))):
     medsat = cv2.medianBlur(sat.astype(np.uint8), 91).astype(np.float32)
     m = ((gray - med > 14) & (medsat - sat > 6)) | ((gray - med > 40))
     m = m.astype(np.uint8) * 255
-    if name[:2] in ('C1','C2','C3','C4','H3') and m.sum() > 255 * 150:
+    if name[:2] in ('C1','C2','C3','C4','C5','C6','C7','C8','H3','H4','H5','L1','O5','B3') and m.sum() > 255 * 150:
         m = cv2.dilate(m, np.ones((9, 9), np.uint8))
         full = np.zeros((H, W), np.uint8); full[y0:, x0:] = m
         arr = cv2.inpaint(arr, full, 6, cv2.INPAINT_TELEA)
@@ -32,7 +32,7 @@ for f in sorted(glob.glob(os.path.join(src, '*.png'))):
         spill = d
     else:
         d = g - np.maximum(r, b)           # green key
-    lo, hi = 38.0, 95.0
+    lo, hi = (125.0, 190.0) if name.startswith('B3') else (38.0, 95.0)  # B3 has green moss: key only the pure-green bg
     alpha = 1.0 - np.clip((d - lo) / (hi - lo), 0, 1)
     # despill
     if name.startswith('B2') or name.startswith('ST2'):
