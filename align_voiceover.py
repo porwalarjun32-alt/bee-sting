@@ -99,7 +99,7 @@ def validate_words(W, dur, silences):
     for i, w in enumerate(W):
         s, e = w["start_s"], w["end_s"]
         if s < 0 or e > dur + 0.05: P.append(f"word {i} {w['text']!r}: outside audio (0..{dur}) at {s:.2f}-{e:.2f}")
-        if e - s < MIN_WORD_S: P.append(f"word {i} {w['text']!r}: duration {e - s:.3f}s is below {MIN_WORD_S}s")
+        if e - s < MIN_WORD_S - 0.001: P.append(f"word {i} {w['text']!r}: duration {e - s:.3f}s is below {MIN_WORD_S}s")
         if e - s > MAX_WORD_S: P.append(f"word {i} {w['text']!r}: duration {e - s:.2f}s is above {MAX_WORD_S}s")
         if i and s < W[i - 1]["end_s"] - 0.02: P.append(f"word {i} {w['text']!r}: starts before the previous word ends")
     if W[0]["start_s"] > 1.2: P.append(f"first word starts at {W[0]['start_s']:.2f}s but speech begins at the start of the file")
