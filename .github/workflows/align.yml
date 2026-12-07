@@ -1,42 +1,76 @@
-name: Bee Sting Audio Alignment
+# Complete, ready-to-use workflow. Save it as  .github/workflows/align-voiceover.yml
+# Repo root must contain: align_voiceover.py, bee_sting_sync.json, requirements-align.txt and the audio file.
+name: Align voiceover
 
 on:
   workflow_dispatch:
 
-permissions:
-  contents: read
+env:
+  AUDIO_FILE: 20261206_175446.m4a
+  SYNC_JSON: bee_sting_sync.json
+  OUT_JSON: out_aligned.json
+  # Exact aligner commit that the script was checked against (ctc-forced-aligner 0.3.0)
+  CTC_ALIGNER_URL: https://github.com/MahmoudAshraf97/ctc-forced-aligner/archive/277720ff832f6ec92bc97e32c7a6eda5dc466277.zip
+  HF_HOME: ${{ github.workspace }}/.hf-cache
 
 jobs:
   align:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
-
+    timeout-minutes: 45
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
-      - name: Install FFmpeg
+      - name: Install system tools (ffmpeg, ffprobe, C++ compiler)
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg g++
+
+      - name: Install Python dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-align.txt
+          # --no-deps: its requirements.txt lists torchcodec, which is not used and can clash with torch
+          pip install --no-deps "$CTC_ALIGNER_URL"
 
-      - name: Install alignment package
-        run: pip install stable-ts
-
-      - name: Align voiceover
+      - name: Check imports and API before the long run
         run: |
-          python align_voiceover.py 20261206_175446.m4a bee_sting_sync.json out_aligned.json
+          python - <<'PY'
+          import inspect, ctc_forced_aligner as C
+          print("ctc_forced_aligner", C.__version__)
+          assert C.__version__ == "0.3.0"
+          need = {"load_alignment_model": ["device", "dtype"], "load_audio": ["audio_file", "dtype", "device"],
+                  "generate_emissions": ["model", "audio_waveform", "batch_size"],
+                  "preprocess_text": ["text", "romanize", "language"], "get_alignments": ["emissions", "tokens", "tokenizer"],
+                  "get_spans": ["tokens", "segments", "blank"], "postprocess_results": ["text_starred", "spans", "stride", "scores"],
+                  "text_normalize": ["text", "iso_code"]}
+          for fn, args in need.items():
+              ps = list(inspect.signature(getattr(C, fn)).parameters)
+              assert all(a in ps for a in args), (fn, ps)
+          from ctc_forced_aligner.ctc_forced_aligner import forced_align  # compiled C++ extension
+          print("API check OK")
+          PY
 
-      - name: Save alignment results
+      - name: Cache Hugging Face model
+        uses: actions/cache@v4
+        with:
+          path: .hf-cache
+          key: hf-mms-300m-forced-aligner
+
+      - name: Align voiceover (exits with an error if alignment is incomplete)
+        run: python align_voiceover.py "$AUDIO_FILE" "$SYNC_JSON" "$OUT_JSON"
+
+      - name: Re-validate the result
+        run: python align_voiceover.py --validate-only "$OUT_JSON"
+
+      - name: Upload results (also on failure, so the diagnostics are kept)
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: Bee-Sting-Aligned-Files
+          name: alignment
           path: |
-            out_aligned.json
-            out_aligned_scenes.csv
-            out_aligned_subtitles.csv
+            out_aligned*.json
+            out_aligned*.csv
+          if-no-files-found: warn

@@ -1,0 +1,9 @@
+# Pinned to the versions the alignment script was checked against (Python 3.12).
+# torch is installed separately in the workflow (CPU build). The aligner itself is installed
+# with --no-deps in the workflow (see workflow_snippet.yml), so do NOT add it here.
+transformers==4.56.0
+uroman==1.3.1.1
+Unidecode==1.4.0
+nltk==3.10.4
+numpy>=1.26,<3
+pybind11>=2.12
