@@ -1,0 +1,42 @@
+name: Bee Sting Audio Alignment
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install alignment package
+        run: pip install stable-ts
+
+      - name: Align voiceover
+        run: |
+          python align_voiceover.py 20261206_175446.m4a bee_sting_sync.json out_aligned.json
+
+      - name: Save alignment results
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bee-Sting-Aligned-Files
+          path: |
+            out_aligned.json
+            out_aligned_scenes.csv
+            out_aligned_subtitles.csv
