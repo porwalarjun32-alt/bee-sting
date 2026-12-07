@@ -1,0 +1,3354 @@
+{
+ "meta": {
+  "project": "Bee Sting",
+  "audio_file": "20261206_175446.m4a",
+  "audio_duration_s": 109.62,
+  "fps": 30,
+  "total_frames": 3289,
+  "alignment_status": "NOT_ALIGNED: all word, scene and subtitle times are null until align_voiceover.py is run on the real audio",
+  "script_word_count": 337,
+  "script_note": "Script text retyped verbatim from the approved script; diff it against your original before alignment. Stage directions like [Hook, shocked] are excluded.",
+  "subtitle_note": "English beats follow the order of the spoken Hindi (so S01 beats follow speech order). Each beat is anchored to a Hindi word index and gets its time from that word after alignment.",
+  "word_count_check": {
+   "whitespace_words": 337,
+   "note": "The 541 figure reproduces exactly as a regex \\w+ token count (or letters-only count) of the spoken text, which splits Hindi words at vowel signs (matras). Whitespace word count is 337 (354 with delivery tags). The JSON words match the script word for word, in order. Verify your own file with verify_script.py."
+  }
+ },
+ "measured_silences": {
+  "method": "ffmpeg silencedetect, noise -40 dB, min 0.25 s, measured on the actual M4A",
+  "note": "Real measurements of pauses, but NOT mapped to words or scenes. Use only to cross-check the alignment.",
+  "intervals_s": [
+   [
+    1.352,
+    1.605
+   ],
+   [
+    5.865,
+    6.219
+   ],
+   [
+    10.582,
+    10.985
+   ],
+   [
+    21.828,
+    22.225
+   ],
+   [
+    35.069,
+    35.406
+   ],
+   [
+    37.284,
+    37.66
+   ],
+   [
+    48.765,
+    49.235
+   ],
+   [
+    51.524,
+    51.908
+   ],
+   [
+    56.518,
+    56.884
+   ],
+   [
+    58.196,
+    58.467
+   ],
+   [
+    63.534,
+    63.975
+   ],
+   [
+    64.91,
+    65.27
+   ],
+   [
+    65.535,
+    66.039
+   ],
+   [
+    66.298,
+    66.647
+   ],
+   [
+    68.303,
+    68.687
+   ],
+   [
+    70.744,
+    70.995
+   ],
+   [
+    72.925,
+    73.182
+   ],
+   [
+    75.356,
+    75.785
+   ],
+   [
+    76.052,
+    76.448
+   ],
+   [
+    78.124,
+    78.584
+   ],
+   [
+    78.839,
+    79.245
+   ],
+   [
+    81.089,
+    81.376
+   ],
+   [
+    83.109,
+    83.545
+   ],
+   [
+    83.833,
+    84.257
+   ],
+   [
+    86.939,
+    87.299
+   ],
+   [
+    94.17,
+    94.421
+   ],
+   [
+    100.577,
+    101.051
+   ],
+   [
+    104.117,
+    104.479
+   ],
+   [
+    108.308,
+    108.56
+   ],
+   [
+    109.311,
+    109.621
+   ]
+  ]
+ },
+ "words": [
+  {
+   "i": 0,
+   "text": "क्या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 1,
+   "text": "आपने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 2,
+   "text": "कभी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 3,
+   "text": "सोचा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 4,
+   "text": "है",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 5,
+   "text": "कि",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 6,
+   "text": "हमें",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 7,
+   "text": "मधुमक्खी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 8,
+   "text": "काटे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 9,
+   "text": "तो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 10,
+   "text": "हम",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 11,
+   "text": "सबसे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 12,
+   "text": "पहले",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 13,
+   "text": "चाबी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 14,
+   "text": "या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 15,
+   "text": "ताला",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 16,
+   "text": "क्यों",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 17,
+   "text": "रगड़ते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 18,
+   "text": "हैं...",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 19,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 20,
+   "text": "ये",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 21,
+   "text": "ग़लती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 22,
+   "text": "कैसे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 23,
+   "text": "आपको",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 24,
+   "text": "सिर्फ़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 25,
+   "text": "30",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 26,
+   "text": "सेकंड",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 27,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 28,
+   "text": "महंगी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 29,
+   "text": "पड़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 30,
+   "text": "सकती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 31,
+   "text": "है!",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 32,
+   "text": "क्योंकि",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 33,
+   "text": "मधुमक्खी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 34,
+   "text": "का",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 35,
+   "text": "डंक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 36,
+   "text": "सुई",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 37,
+   "text": "जैसा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 38,
+   "text": "सीधा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 39,
+   "text": "नहीं",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 40,
+   "text": "होता।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 41,
+   "text": "उस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 42,
+   "text": "पर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 43,
+   "text": "आरी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 44,
+   "text": "जैसे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 45,
+   "text": "उलटे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 46,
+   "text": "कांटे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 47,
+   "text": "होते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 48,
+   "text": "हैं।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 49,
+   "text": "इसीलिए",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 50,
+   "text": "डंक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 51,
+   "text": "मारते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 52,
+   "text": "ही",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 53,
+   "text": "वो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 54,
+   "text": "आपकी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 55,
+   "text": "चमड़ी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 56,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 57,
+   "text": "फंस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 58,
+   "text": "जाता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 59,
+   "text": "है,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 60,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 61,
+   "text": "मधुमक्खी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 62,
+   "text": "उसे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 63,
+   "text": "छोड़कर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 64,
+   "text": "उड़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 65,
+   "text": "जाती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 66,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 67,
+   "text": "पर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 68,
+   "text": "असली",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 69,
+   "text": "खेल",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 70,
+   "text": "अब",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 71,
+   "text": "शुरू",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 72,
+   "text": "होता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 73,
+   "text": "है!",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 74,
+   "text": "डंक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 75,
+   "text": "के",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 76,
+   "text": "साथ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 77,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 78,
+   "text": "की",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 79,
+   "text": "एक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 80,
+   "text": "छोटी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 81,
+   "text": "सी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 82,
+   "text": "थैली",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 83,
+   "text": "भी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 84,
+   "text": "अंदर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 85,
+   "text": "रह",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 86,
+   "text": "जाती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 87,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 88,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 89,
+   "text": "वो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 90,
+   "text": "थैली,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 91,
+   "text": "मधुमक्खी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 92,
+   "text": "के",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 93,
+   "text": "जाने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 94,
+   "text": "के",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 95,
+   "text": "बाद",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 96,
+   "text": "भी,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 97,
+   "text": "अगले",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 98,
+   "text": "30",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 99,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 100,
+   "text": "60",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 101,
+   "text": "सेकंड",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 102,
+   "text": "तक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 103,
+   "text": "खुद",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 104,
+   "text": "पंप",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 105,
+   "text": "करके",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 106,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 107,
+   "text": "अंदर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 108,
+   "text": "भेजती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 109,
+   "text": "रहती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 110,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 111,
+   "text": "यानी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 112,
+   "text": "यहाँ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 113,
+   "text": "हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 114,
+   "text": "सेकंड",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 115,
+   "text": "की",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 116,
+   "text": "क़ीमत",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 117,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 118,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 119,
+   "text": "हम",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 120,
+   "text": "क्या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 121,
+   "text": "करते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 122,
+   "text": "हैं?",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 123,
+   "text": "चाबी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 124,
+   "text": "ढूंढने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 125,
+   "text": "जाते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 126,
+   "text": "हैं,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 127,
+   "text": "चूना",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 128,
+   "text": "लगाते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 129,
+   "text": "हैं,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 130,
+   "text": "किसी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 131,
+   "text": "को",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 132,
+   "text": "आवाज़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 133,
+   "text": "देते",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 134,
+   "text": "हैं...",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 135,
+   "text": "इस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 136,
+   "text": "सब",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 137,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 138,
+   "text": "कीमती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 139,
+   "text": "टाइम",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 140,
+   "text": "निकल",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 141,
+   "text": "जाता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 142,
+   "text": "है,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 143,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 144,
+   "text": "पूरा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 145,
+   "text": "अंदर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 146,
+   "text": "चला",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 147,
+   "text": "जाता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 148,
+   "text": "है,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 149,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 150,
+   "text": "गंदी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 151,
+   "text": "चाबी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 152,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 153,
+   "text": "इन्फेक्शन",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 154,
+   "text": "का",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 155,
+   "text": "खतरा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 156,
+   "text": "अलग।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 157,
+   "text": "तो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 158,
+   "text": "फिर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 159,
+   "text": "लोहा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 160,
+   "text": "रगड़ने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 161,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 162,
+   "text": "आराम",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 163,
+   "text": "क्यों",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 164,
+   "text": "मिलता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 165,
+   "text": "है?",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 166,
+   "text": "क्योंकि",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 167,
+   "text": "ठंडी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 168,
+   "text": "चीज़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 169,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 170,
+   "text": "वो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 171,
+   "text": "जगह",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 172,
+   "text": "थोड़ी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 173,
+   "text": "सुन्न",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 174,
+   "text": "हो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 175,
+   "text": "जाती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 176,
+   "text": "है,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 177,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 178,
+   "text": "दर्द",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 179,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 180,
+   "text": "ध्यान",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 181,
+   "text": "बँट",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 182,
+   "text": "जाता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 183,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 184,
+   "text": "हमें",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 185,
+   "text": "लगता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 186,
+   "text": "है",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 187,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 188,
+   "text": "उतर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 189,
+   "text": "गया।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 190,
+   "text": "लेकिन",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 191,
+   "text": "सच",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 192,
+   "text": "ये",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 193,
+   "text": "है",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 194,
+   "text": "कि",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 195,
+   "text": "लोहे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 196,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 197,
+   "text": "ऐसा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 198,
+   "text": "कोई",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 199,
+   "text": "जादू",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 200,
+   "text": "नहीं",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 201,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 202,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 203,
+   "text": "लोहे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 204,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 205,
+   "text": "नहीं",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 206,
+   "text": "उतरता।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 207,
+   "text": "तो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 208,
+   "text": "सही",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 209,
+   "text": "तरीका",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 210,
+   "text": "क्या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 211,
+   "text": "है?",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 212,
+   "text": "सुनो।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 213,
+   "text": "एक:",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 214,
+   "text": "डंक",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 215,
+   "text": "दिखे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 216,
+   "text": "तो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 217,
+   "text": "तुरंत",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 218,
+   "text": "निकालो।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 219,
+   "text": "नाखून,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 220,
+   "text": "ATM",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 221,
+   "text": "कार्ड,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 222,
+   "text": "जो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 223,
+   "text": "भी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 224,
+   "text": "पास",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 225,
+   "text": "हो।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 226,
+   "text": "कैसे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 227,
+   "text": "निकाला,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 228,
+   "text": "ये",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 229,
+   "text": "मायने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 230,
+   "text": "नहीं",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 231,
+   "text": "रखता,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 232,
+   "text": "कितनी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 233,
+   "text": "जल्दी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 234,
+   "text": "निकाला,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 235,
+   "text": "यही",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 236,
+   "text": "मायने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 237,
+   "text": "रखता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 238,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 239,
+   "text": "दो:",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 240,
+   "text": "साबुन-पानी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 241,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 242,
+   "text": "अच्छे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 243,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 244,
+   "text": "धोओ।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 245,
+   "text": "तीन:",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 246,
+   "text": "कपड़े",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 247,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 248,
+   "text": "बर्फ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 249,
+   "text": "लपेटकर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 250,
+   "text": "सिकाई",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 251,
+   "text": "करो,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 252,
+   "text": "इससे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 253,
+   "text": "सूजन",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 254,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 255,
+   "text": "दर्द",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 256,
+   "text": "कम",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 257,
+   "text": "होगा।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 258,
+   "text": "चार:",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 259,
+   "text": "उस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 260,
+   "text": "जगह",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 261,
+   "text": "को",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 262,
+   "text": "बार-बार",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 263,
+   "text": "खुजाना",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 264,
+   "text": "या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 265,
+   "text": "दबाना",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 266,
+   "text": "मत।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 267,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 268,
+   "text": "ये",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 269,
+   "text": "बात",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 270,
+   "text": "गाँठ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 271,
+   "text": "बाँध",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 272,
+   "text": "लो!",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 273,
+   "text": "अगर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 274,
+   "text": "सांस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 275,
+   "text": "फूलने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 276,
+   "text": "लगे,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 277,
+   "text": "चेहरा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 278,
+   "text": "या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 279,
+   "text": "होंठ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 280,
+   "text": "सूजें,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 281,
+   "text": "पूरे",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 282,
+   "text": "शरीर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 283,
+   "text": "पर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 284,
+   "text": "दाने",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 285,
+   "text": "निकलें,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 286,
+   "text": "या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 287,
+   "text": "चक्कर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 288,
+   "text": "आए,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 289,
+   "text": "तो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 290,
+   "text": "घरेलू",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 291,
+   "text": "इलाज",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 292,
+   "text": "छोड़ो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 293,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 294,
+   "text": "सीधा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 295,
+   "text": "अस्पताल",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 296,
+   "text": "भागो!",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 297,
+   "text": "कुछ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 298,
+   "text": "लोगों",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 299,
+   "text": "को",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 300,
+   "text": "मधुमक्खी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 301,
+   "text": "के",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 302,
+   "text": "ज़हर",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 303,
+   "text": "से",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 304,
+   "text": "जानलेवा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 305,
+   "text": "एलर्जी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 306,
+   "text": "होती",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 307,
+   "text": "है।",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 308,
+   "text": "बचपन",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 309,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 310,
+   "text": "आपके",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 311,
+   "text": "साथ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 312,
+   "text": "भी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 313,
+   "text": "चाबी",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 314,
+   "text": "या",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 315,
+   "text": "चूना",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 316,
+   "text": "वाला",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 317,
+   "text": "टोटका",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 318,
+   "text": "हुआ",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 319,
+   "text": "था?",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 320,
+   "text": "कमेंट",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 321,
+   "text": "में",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 322,
+   "text": "बताओ,",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 323,
+   "text": "और",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 324,
+   "text": "ये",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 325,
+   "text": "वीडियो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 326,
+   "text": "उस",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 327,
+   "text": "रिश्तेदार",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 328,
+   "text": "को",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 329,
+   "text": "भेजो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 330,
+   "text": "जो",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 331,
+   "text": "हमेशा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 332,
+   "text": "कहता",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 333,
+   "text": "है",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 334,
+   "text": "\"लोहा",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 335,
+   "text": "रगड़",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  },
+  {
+   "i": 336,
+   "text": "दो\"!",
+   "start_s": null,
+   "end_s": null,
+   "confidence": null
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "S01",
+   "first_word_index": 0,
+   "last_word_index": 18,
+   "text_hi": "क्या आपने कभी सोचा है कि हमें मधुमक्खी काटे तो हम सबसे पहले चाबी या ताला क्यों रगड़ते हैं...",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "EVER WONDERED WHEN",
+     "en_line2": "A BEE STINGS...",
+     "color": "gold",
+     "anchor_word_index": 0,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "WHY WE RUB",
+     "en_line2": "A KEY OR A LOCK?",
+     "color": "gold",
+     "anchor_word_index": 13,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S02",
+   "first_word_index": 19,
+   "last_word_index": 31,
+   "text_hi": "और ये ग़लती कैसे आपको सिर्फ़ 30 सेकंड में महंगी पड़ सकती है!",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "AND HOW THIS MISTAKE",
+     "en_line2": "GETS EXPENSIVE",
+     "color": "gold",
+     "anchor_word_index": 19,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "IN JUST",
+     "en_line2": "30 SECONDS",
+     "color": "gold",
+     "anchor_word_index": 24,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S03",
+   "first_word_index": 32,
+   "last_word_index": 40,
+   "text_hi": "क्योंकि मधुमक्खी का डंक सुई जैसा सीधा नहीं होता।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "A BEE'S STINGER",
+     "en_line2": "ISN'T A STRAIGHT NEEDLE",
+     "color": "gold",
+     "anchor_word_index": 32,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S04",
+   "first_word_index": 41,
+   "last_word_index": 48,
+   "text_hi": "उस पर आरी जैसे उलटे कांटे होते हैं।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "IT HAS REVERSE",
+     "en_line2": "SAW-LIKE BARBS",
+     "color": "gold",
+     "anchor_word_index": 41,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S05",
+   "first_word_index": 49,
+   "last_word_index": 66,
+   "text_hi": "इसीलिए डंक मारते ही वो आपकी चमड़ी में फंस जाता है, और मधुमक्खी उसे छोड़कर उड़ जाती है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "SO IT GETS STUCK",
+     "en_line2": "IN YOUR SKIN",
+     "color": "gold",
+     "anchor_word_index": 49,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "THE BEE LEAVES IT",
+     "en_line2": "AND FLIES AWAY",
+     "color": "gold",
+     "anchor_word_index": 61,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S06",
+   "first_word_index": 67,
+   "last_word_index": 73,
+   "text_hi": "पर असली खेल अब शुरू होता है!",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "BUT THE REAL GAME",
+     "en_line2": "STARTS NOW",
+     "color": "red",
+     "anchor_word_index": 67,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S07",
+   "first_word_index": 74,
+   "last_word_index": 87,
+   "text_hi": "डंक के साथ ज़हर की एक छोटी सी थैली भी अंदर रह जाती है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "A TINY VENOM SAC",
+     "en_line2": "STAYS INSIDE TOO",
+     "color": "gold",
+     "anchor_word_index": 74,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S08",
+   "first_word_index": 88,
+   "last_word_index": 110,
+   "text_hi": "और वो थैली, मधुमक्खी के जाने के बाद भी, अगले 30 से 60 सेकंड तक खुद पंप करके ज़हर अंदर भेजती रहती है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "EVEN AFTER THE BEE LEAVES",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 88,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "IT KEEPS PUMPING VENOM",
+     "en_line2": "FOR 30 TO 60 SECONDS",
+     "color": "gold",
+     "anchor_word_index": 103,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S09",
+   "first_word_index": 111,
+   "last_word_index": 117,
+   "text_hi": "यानी यहाँ हर सेकंड की क़ीमत है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "EVERY SECOND",
+     "en_line2": "COUNTS HERE",
+     "color": "gold",
+     "anchor_word_index": 111,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "first_word_index": 118,
+   "last_word_index": 134,
+   "text_hi": "और हम क्या करते हैं? चाबी ढूंढने जाते हैं, चूना लगाते हैं, किसी को आवाज़ देते हैं...",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "AND WHAT DO WE DO?",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 118,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "LOOK FOR A KEY",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 123,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "APPLY LIME",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 127,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "CALL OUT FOR SOMEONE",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 130,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S11",
+   "first_word_index": 135,
+   "last_word_index": 156,
+   "text_hi": "इस सब में कीमती टाइम निकल जाता है, ज़हर पूरा अंदर चला जाता है, और गंदी चाबी से इन्फेक्शन का खतरा अलग।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "PRECIOUS TIME",
+     "en_line2": "IS LOST",
+     "color": "gold",
+     "anchor_word_index": 135,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "VENOM GOES",
+     "en_line2": "ALL THE WAY IN",
+     "color": "red",
+     "anchor_word_index": 143,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "PLUS INFECTION RISK",
+     "en_line2": "FROM A DIRTY KEY",
+     "color": "red",
+     "anchor_word_index": 149,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S12",
+   "first_word_index": 157,
+   "last_word_index": 165,
+   "text_hi": "तो फिर लोहा रगड़ने से आराम क्यों मिलता है?",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "SO WHY DOES IRON",
+     "en_line2": "GIVE RELIEF?",
+     "color": "cyan",
+     "anchor_word_index": 157,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S13",
+   "first_word_index": 166,
+   "last_word_index": 183,
+   "text_hi": "क्योंकि ठंडी चीज़ से वो जगह थोड़ी सुन्न हो जाती है, और दर्द से ध्यान बँट जाता है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "COLD NUMBS",
+     "en_line2": "THE SPOT",
+     "color": "cyan",
+     "anchor_word_index": 166,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "AND DISTRACTS",
+     "en_line2": "FROM THE PAIN",
+     "color": "cyan",
+     "anchor_word_index": 177,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S14",
+   "first_word_index": 184,
+   "last_word_index": 189,
+   "text_hi": "हमें लगता है ज़हर उतर गया।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "WE THINK THE VENOM",
+     "en_line2": "CAME OUT",
+     "color": "gold",
+     "anchor_word_index": 184,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S15",
+   "first_word_index": 190,
+   "last_word_index": 206,
+   "text_hi": "लेकिन सच ये है कि लोहे में ऐसा कोई जादू नहीं है। ज़हर लोहे से नहीं उतरता।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "BUT THE TRUTH:",
+     "en_line2": "NO MAGIC IN IRON",
+     "color": "red",
+     "anchor_word_index": 190,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "VENOM DOESN'T COME OUT",
+     "en_line2": "WITH IRON",
+     "color": "red",
+     "anchor_word_index": 202,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S16",
+   "first_word_index": 207,
+   "last_word_index": 212,
+   "text_hi": "तो सही तरीका क्या है? सुनो।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "SO WHAT'S THE",
+     "en_line2": "RIGHT WAY?",
+     "color": "lime",
+     "anchor_word_index": 207,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "LISTEN",
+     "en_line2": "",
+     "color": "lime",
+     "anchor_word_index": 212,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S17",
+   "first_word_index": 213,
+   "last_word_index": 238,
+   "text_hi": "एक: डंक दिखे तो तुरंत निकालो। नाखून, ATM कार्ड, जो भी पास हो। कैसे निकाला, ये मायने नहीं रखता, कितनी जल्दी निकाला, यही मायने रखता है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "ONE",
+     "en_line2": "",
+     "color": "lime",
+     "anchor_word_index": 213,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "REMOVE THE STINGER",
+     "en_line2": "IMMEDIATELY",
+     "color": "lime",
+     "anchor_word_index": 214,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "NAIL, ATM CARD,",
+     "en_line2": "ANYTHING NEARBY",
+     "color": "lime",
+     "anchor_word_index": 219,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "HOW YOU REMOVE IT",
+     "en_line2": "DOESN'T MATTER",
+     "color": "lime",
+     "anchor_word_index": 226,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "HOW FAST",
+     "en_line2": "DOES",
+     "color": "lime",
+     "anchor_word_index": 232,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S18",
+   "first_word_index": 239,
+   "last_word_index": 244,
+   "text_hi": "दो: साबुन-पानी से अच्छे से धोओ।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "TWO",
+     "en_line2": "",
+     "color": "lime",
+     "anchor_word_index": 239,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "WASH WELL WITH",
+     "en_line2": "SOAP AND WATER",
+     "color": "cyan",
+     "anchor_word_index": 240,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S19",
+   "first_word_index": 245,
+   "last_word_index": 257,
+   "text_hi": "तीन: कपड़े में बर्फ लपेटकर सिकाई करो, इससे सूजन और दर्द कम होगा।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "THREE",
+     "en_line2": "",
+     "color": "lime",
+     "anchor_word_index": 245,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "WRAP ICE IN CLOTH",
+     "en_line2": "AND COMPRESS",
+     "color": "cyan",
+     "anchor_word_index": 246,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "LESS SWELLING",
+     "en_line2": "AND PAIN",
+     "color": "cyan",
+     "anchor_word_index": 252,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S20",
+   "first_word_index": 258,
+   "last_word_index": 266,
+   "text_hi": "चार: उस जगह को बार-बार खुजाना या दबाना मत।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "FOUR",
+     "en_line2": "",
+     "color": "lime",
+     "anchor_word_index": 258,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "DON'T SCRATCH",
+     "en_line2": "OR PRESS",
+     "color": "red",
+     "anchor_word_index": 259,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S21",
+   "first_word_index": 267,
+   "last_word_index": 272,
+   "text_hi": "और ये बात गाँठ बाँध लो!",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "REMEMBER",
+     "en_line2": "THIS",
+     "color": "gold",
+     "anchor_word_index": 267,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S22",
+   "first_word_index": 273,
+   "last_word_index": 288,
+   "text_hi": "अगर सांस फूलने लगे, चेहरा या होंठ सूजें, पूरे शरीर पर दाने निकलें, या चक्कर आए,",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "IF BREATHING",
+     "en_line2": "GETS HARD",
+     "color": "red",
+     "anchor_word_index": 273,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "FACE OR LIPS",
+     "en_line2": "SWELL",
+     "color": "red",
+     "anchor_word_index": 277,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "RASH ALL",
+     "en_line2": "OVER THE BODY",
+     "color": "red",
+     "anchor_word_index": 281,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "OR DIZZINESS",
+     "en_line2": "",
+     "color": "red",
+     "anchor_word_index": 286,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S23",
+   "first_word_index": 289,
+   "last_word_index": 296,
+   "text_hi": "तो घरेलू इलाज छोड़ो और सीधा अस्पताल भागो!",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "SKIP HOME REMEDIES",
+     "en_line2": "GO STRAIGHT TO HOSPITAL",
+     "color": "red",
+     "anchor_word_index": 289,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S24",
+   "first_word_index": 297,
+   "last_word_index": 307,
+   "text_hi": "कुछ लोगों को मधुमक्खी के ज़हर से जानलेवा एलर्जी होती है।",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "SOME PEOPLE HAVE A",
+     "en_line2": "LIFE-THREATENING ALLERGY",
+     "color": "gold",
+     "anchor_word_index": 297,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S25",
+   "first_word_index": 308,
+   "last_word_index": 319,
+   "text_hi": "बचपन में आपके साथ भी चाबी या चूना वाला टोटका हुआ था?",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "DID THE KEY OR LIME TRICK",
+     "en_line2": "HAPPEN TO YOU AS A KID?",
+     "color": "gold",
+     "anchor_word_index": 308,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  },
+  {
+   "scene": "S26",
+   "first_word_index": 320,
+   "last_word_index": 336,
+   "text_hi": "कमेंट में बताओ, और ये वीडियो उस रिश्तेदार को भेजो जो हमेशा कहता है \"लोहा रगड़ दो\"!",
+   "start_s": null,
+   "end_s": null,
+   "cut_s": null,
+   "start_frame": null,
+   "end_frame": null,
+   "subtitle_beats": [
+    {
+     "en_line1": "TELL US IN THE COMMENTS",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 320,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "SEND THIS TO THAT RELATIVE",
+     "en_line2": "",
+     "color": "gold",
+     "anchor_word_index": 323,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    },
+    {
+     "en_line1": "WHO SAYS",
+     "en_line2": "\"RUB IRON\"",
+     "color": "gold",
+     "anchor_word_index": 330,
+     "start_s": null,
+     "end_s": null,
+     "start_frame": null,
+     "end_frame": null
+    }
+   ]
+  }
+ ]
+}
